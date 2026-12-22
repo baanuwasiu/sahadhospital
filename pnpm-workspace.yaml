@@ -1,0 +1,5 @@
+# pnpm 11 blocks dependency lifecycle scripts by default and exits with
+# ERR_PNPM_IGNORED_BUILDS when a package needs one. esbuild uses a postinstall
+# script to select its native binary; Vite needs that binary to build this app.
+allowBuilds:
+  esbuild: true

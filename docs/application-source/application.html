@@ -1,0 +1,2226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Application for Management Approval — Bespoke Accounting Solution for Sahad Hospitals Ltd</title>
+    <meta name="author" content="Asaa Royals Associates" />
+    <meta name="description" content="Written application to the Management of Sahad Hospitals Ltd for the transition from QuickBooks Online to a bespoke accounting solution." />
+    <style>
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      :root {
+        --navy: #102b3f;
+        --navy-2: #173f5f;
+        --navy-3: #0b2030;
+        --green: #0d7c59;
+        --green-deep: #095c43;
+        --green-soft: #eaf4ee;
+        --gold: #c7a15a;
+        --gold-soft: #fbf5e9;
+        --cream: #fbf8f1;
+        --ink: #263c43;
+        --muted: #61726c;
+        --faint: #8a978f;
+        --line: #e5dfd3;
+        --line-soft: #eee9df;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #e9e7e1;
+      }
+
+      body {
+        color: var(--ink);
+        font-family: Calibri, "Segoe UI", Arial, sans-serif;
+        font-size: 10.4pt;
+        line-height: 1.43;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        text-rendering: geometricPrecision;
+      }
+
+      strong {
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      em {
+        color: inherit;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      p,
+      ul,
+      figure {
+        margin-top: 0;
+      }
+
+      .page {
+        position: relative;
+        width: 210mm;
+        height: 297mm;
+        margin: 0 auto;
+        padding: 25mm 19mm 17mm;
+        overflow: hidden;
+        page-break-after: always;
+        break-after: page;
+        background: #fff;
+      }
+
+      .page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      .page-body {
+        height: 255mm;
+        overflow: hidden;
+      }
+
+      .page-head {
+        position: absolute;
+        top: 10.2mm;
+        right: 19mm;
+        left: 19mm;
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        padding-bottom: 2.3mm;
+        border-bottom: 0.25mm solid var(--line);
+        color: var(--muted);
+        font-size: 6.8pt;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        line-height: 1.2;
+        text-transform: uppercase;
+      }
+
+      .page-head strong {
+        color: var(--navy);
+        font-weight: 800;
+      }
+
+      .page-head .sep {
+        padding: 0 1.5mm;
+        color: var(--gold);
+      }
+
+      .page-head__right {
+        color: var(--gold);
+        font-size: 6.8pt;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+      }
+
+      .page-foot {
+        position: absolute;
+        right: 19mm;
+        bottom: 8mm;
+        left: 19mm;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: #8c928a;
+        font-size: 7.2pt;
+        letter-spacing: 0.015em;
+      }
+
+      .page-num {
+        color: var(--navy);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 8.4pt;
+        font-weight: 600;
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Cover                                                              */
+      /* ------------------------------------------------------------------ */
+
+      .page.cover {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        background: var(--cream);
+      }
+
+      .cover-top {
+        position: relative;
+        min-height: 162mm;
+        padding: 17mm 21mm 15mm;
+        overflow: hidden;
+        color: #fff;
+        background:
+          radial-gradient(circle at 88% 8%, rgba(38, 165, 125, 0.33), transparent 31%),
+          radial-gradient(circle at 8% 92%, rgba(199, 161, 90, 0.14), transparent 28%),
+          linear-gradient(142deg, #0a2635 0%, #102b3f 48%, #17465a 100%);
+      }
+
+      .cover-top::before {
+        content: "";
+        position: absolute;
+        top: -39mm;
+        right: -32mm;
+        width: 115mm;
+        height: 115mm;
+        border: 0.3mm solid rgba(173, 225, 204, 0.2);
+        border-radius: 50%;
+        box-shadow:
+          0 0 0 15mm rgba(173, 225, 204, 0.04),
+          0 0 0 33mm rgba(173, 225, 204, 0.028),
+          0 0 0 54mm rgba(173, 225, 204, 0.02);
+      }
+
+      .cover-top::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        right: 0;
+        left: 0;
+        height: 100%;
+        background-image: radial-gradient(rgba(255, 255, 255, 0.24) 0.22mm, transparent 0.25mm);
+        background-size: 4.6mm 4.6mm;
+        opacity: 0.35;
+        mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), transparent 72%);
+        pointer-events: none;
+      }
+
+      .cover-brand {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 10mm;
+      }
+
+      .cover-sahad {
+        display: flex;
+        align-items: center;
+        gap: 3.6mm;
+      }
+
+      .cover-logo {
+        display: grid;
+        place-items: center;
+        width: 15.4mm;
+        height: 15.4mm;
+        border-radius: 3.8mm;
+        background: #fff;
+        box-shadow: 0 2mm 7mm rgba(0, 0, 0, 0.18);
+      }
+
+      .cover-logo img {
+        width: 14mm;
+        height: 14mm;
+        object-fit: contain;
+      }
+
+      .cover-sahad__name {
+        color: #fff;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 26pt;
+        font-weight: 500;
+        letter-spacing: -0.04em;
+        line-height: 0.92;
+      }
+
+      .cover-sahad__sub {
+        margin-top: 1.1mm;
+        color: rgba(232, 246, 238, 0.68);
+        font-size: 6.4pt;
+        font-weight: 700;
+        letter-spacing: 0.32em;
+      }
+
+      .cover-asaa {
+        padding-top: 1.1mm;
+        color: #f0d8a9;
+        font-size: 7.8pt;
+        font-weight: 700;
+        letter-spacing: 0.19em;
+        line-height: 1.55;
+        text-align: right;
+      }
+
+      .cover-asaa span {
+        display: block;
+        color: rgba(227, 242, 235, 0.58);
+        font-size: 6.4pt;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+      }
+
+      .cover-kicker {
+        position: relative;
+        z-index: 1;
+        margin: 25mm 0 5mm;
+        color: #9be2c1;
+        font-size: 7.8pt;
+        font-weight: 800;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .cover-title {
+        position: relative;
+        z-index: 1;
+        max-width: 150mm;
+        margin: 0;
+        color: #fff;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 38pt;
+        font-weight: 500;
+        letter-spacing: -0.045em;
+        line-height: 1.02;
+      }
+
+      .cover-title em {
+        color: #8ee0b6;
+        font-weight: 400;
+      }
+
+      .cover-sub {
+        position: relative;
+        z-index: 1;
+        max-width: 132mm;
+        margin: 6.5mm 0 0;
+        color: rgba(236, 247, 241, 0.78);
+        font-size: 11.2pt;
+        line-height: 1.55;
+      }
+
+      .cover-rule {
+        width: 22mm;
+        height: 0.65mm;
+        margin-top: 10mm;
+        background: var(--gold);
+      }
+
+      .cover-bottom {
+        position: relative;
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 11mm 21mm 12mm;
+      }
+
+      .cover-costs {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3.5mm;
+      }
+
+      .cover-cost {
+        min-height: 38mm;
+        padding: 5.2mm 5.6mm 4.8mm;
+        border: 0.25mm solid #e2d8c7;
+        border-radius: 2.8mm;
+        background: #fff;
+        box-shadow: 0 1.3mm 4mm rgba(16, 43, 63, 0.045);
+      }
+
+      .cover-cost__label {
+        color: #7d877e;
+        font-size: 6.7pt;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .cover-cost__value {
+        margin: 3.2mm 0 2.1mm;
+        color: var(--navy);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 28pt;
+        font-weight: 500;
+        letter-spacing: -0.035em;
+        line-height: 1;
+      }
+
+      .cover-cost__sub {
+        color: var(--muted);
+        font-size: 8.5pt;
+        line-height: 1.45;
+      }
+
+      .cover-cost--green {
+        border-color: #c9e2d5;
+        background: linear-gradient(145deg, #f3faf6, #fff);
+      }
+
+      .cover-cost--green .cover-cost__value {
+        color: var(--green-deep);
+      }
+
+      .cover-meta {
+        display: grid;
+        grid-template-columns: 1.2fr 1.2fr 0.75fr;
+        gap: 7mm;
+        margin-top: 9mm;
+        padding-top: 5.4mm;
+        border-top: 0.25mm solid #dfd7c8;
+      }
+
+      .cover-meta__label {
+        margin-bottom: 1.6mm;
+        color: #8b9185;
+        font-size: 6.8pt;
+        font-weight: 800;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+      }
+
+      .cover-meta__value {
+        color: var(--navy);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 10.3pt;
+        line-height: 1.45;
+      }
+
+      .cover-meta__value span {
+        display: block;
+        color: var(--muted);
+        font-family: Calibri, "Segoe UI", Arial, sans-serif;
+        font-size: 8.4pt;
+        line-height: 1.55;
+      }
+
+      .cover-foot {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 7mm;
+        color: #8d9288;
+        font-size: 6.8pt;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Shared typography                                                  */
+      /* ------------------------------------------------------------------ */
+
+      .kicker {
+        margin-bottom: 2.2mm;
+        color: var(--green);
+        font-size: 8pt;
+        font-weight: 800;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .page h2 {
+        margin: 0 0 3.2mm;
+        color: var(--navy);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 24pt;
+        font-weight: 500;
+        letter-spacing: -0.035em;
+        line-height: 1.08;
+      }
+
+      .page h3 {
+        margin: 0 0 2mm;
+        color: var(--navy);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 13.2pt;
+        font-weight: 600;
+        letter-spacing: -0.018em;
+        line-height: 1.2;
+      }
+
+      .page h4 {
+        margin: 0 0 1.8mm;
+        color: var(--green-deep);
+        font-size: 8.4pt;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        line-height: 1.35;
+        text-transform: uppercase;
+      }
+
+      .lead {
+        max-width: 164mm;
+        margin: 0 0 4.8mm;
+        color: #4d635b;
+        font-size: 11.2pt;
+        line-height: 1.5;
+      }
+
+      p {
+        margin: 0 0 2.8mm;
+      }
+
+      ul,
+      ol {
+        margin: 0;
+        padding-left: 4.4mm;
+      }
+
+      li {
+        margin-bottom: 1.3mm;
+      }
+
+      .table-note {
+        margin: 1.9mm 0 0;
+        color: #7d8982;
+        font-size: 7.5pt;
+        line-height: 1.48;
+      }
+
+      .smallcaps {
+        font-size: 8pt;
+        font-weight: 800;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Tables                                                             */
+      /* ------------------------------------------------------------------ */
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        table-layout: fixed;
+      }
+
+      th {
+        padding: 2.1mm 2.8mm;
+        border: 0.25mm solid var(--navy);
+        background: var(--navy);
+        color: #fff;
+        font-size: 7.6pt;
+        font-weight: 700;
+        letter-spacing: 0.055em;
+        line-height: 1.35;
+        text-align: left;
+        text-transform: uppercase;
+        vertical-align: middle;
+      }
+
+      td {
+        padding: 2.1mm 2.8mm;
+        border: 0.25mm solid var(--line);
+        color: #31494f;
+        font-size: 8.7pt;
+        line-height: 1.37;
+        vertical-align: top;
+      }
+
+      tr {
+        break-inside: avoid;
+      }
+
+      tbody tr:nth-child(even) td {
+        background: #fbfaf7;
+      }
+
+      tfoot td {
+        border-color: #c9d8d0;
+        background: #f0f7f3 !important;
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      td.row-label {
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      .num {
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .table-small td {
+        padding-top: 1.55mm;
+        padding-bottom: 1.55mm;
+        font-size: 8.15pt;
+        line-height: 1.33;
+      }
+
+      .table-small th {
+        padding-top: 1.7mm;
+        padding-bottom: 1.7mm;
+        font-size: 7.2pt;
+      }
+
+      .nowrap {
+        white-space: nowrap;
+      }
+
+      .green {
+        color: var(--green-deep) !important;
+      }
+
+      .gold {
+        color: #94702e !important;
+      }
+
+      .muted {
+        color: var(--muted) !important;
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Callouts, cards & layout blocks                                    */
+      /* ------------------------------------------------------------------ */
+
+      .callout {
+        padding: 3.8mm 4.4mm;
+        border-left: 1.1mm solid var(--gold);
+        border-radius: 0 2mm 2mm 0;
+        background: var(--gold-soft);
+        color: #47564e;
+        font-size: 9.2pt;
+        line-height: 1.46;
+      }
+
+      .callout--green {
+        border-left-color: var(--green);
+        background: #f0f8f4;
+      }
+
+      .callout--navy {
+        border-left-color: var(--navy-2);
+        background: #f2f6f8;
+      }
+
+      .callout h3 {
+        margin-bottom: 1.3mm;
+        font-family: Calibri, "Segoe UI", Arial, sans-serif;
+        font-size: 9pt;
+        font-weight: 800;
+        letter-spacing: 0.01em;
+      }
+
+      .callout p:last-child {
+        margin-bottom: 0;
+      }
+
+      .callout strong {
+        color: var(--navy);
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4.6mm;
+      }
+
+      .grid-2--wide {
+        grid-template-columns: 1.12fr 0.88fr;
+      }
+
+      .subhead-row {
+        display: flex;
+        align-items: baseline;
+        gap: 2.2mm;
+        margin: 0 0 1.8mm;
+      }
+
+      .subhead-row .index {
+        color: var(--gold);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 9.6pt;
+        font-weight: 600;
+      }
+
+      .subhead-row h3 {
+        margin: 0;
+        font-size: 12pt;
+      }
+
+      .divider {
+        height: 0.25mm;
+        margin: 4mm 0;
+        background: var(--line);
+      }
+
+      .check-list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .check-list li {
+        position: relative;
+        margin-bottom: 1.4mm;
+        padding-left: 5.1mm;
+      }
+
+      .check-list li::before {
+        content: "";
+        position: absolute;
+        top: 1.05mm;
+        left: 0;
+        width: 2.7mm;
+        height: 1.5mm;
+        border-bottom: 0.55mm solid var(--green);
+        border-left: 0.55mm solid var(--green);
+        transform: rotate(-45deg);
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Page 2 — application letter                                        */
+      /* ------------------------------------------------------------------ */
+
+      .letter-meta {
+        display: flex;
+        justify-content: space-between;
+        gap: 10mm;
+        margin-bottom: 5.3mm;
+        color: var(--muted);
+        font-size: 8.4pt;
+        line-height: 1.45;
+      }
+
+      .letter-meta strong {
+        display: block;
+        color: var(--navy);
+        font-size: 8.8pt;
+      }
+
+      .letter-meta__date {
+        color: var(--navy);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 10.2pt;
+        white-space: nowrap;
+      }
+
+      .subject-box {
+        margin-bottom: 5.4mm;
+        padding: 3.6mm 4.5mm;
+        border-left: 1.1mm solid var(--gold);
+        background: var(--cream);
+        color: var(--navy);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 13.7pt;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        line-height: 1.32;
+      }
+
+      .letter-body {
+        font-size: 10.25pt;
+        line-height: 1.46;
+      }
+
+      .letter-body p {
+        margin-bottom: 3.3mm;
+      }
+
+      .letter-salutation {
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      .letter-request {
+        margin: 4.2mm 0 4mm;
+        padding: 3.4mm 4.2mm;
+        border: 0.25mm solid #cde2d7;
+        border-radius: 2.2mm;
+        background: #f3f9f6;
+      }
+
+      .letter-request__title {
+        margin-bottom: 1.5mm;
+        color: var(--green-deep);
+        font-size: 7.7pt;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .letter-request__grid {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr 0.9fr;
+        gap: 4mm;
+      }
+
+      .letter-request__grid strong {
+        display: block;
+        margin-bottom: 0.6mm;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 17pt;
+        font-weight: 600;
+        letter-spacing: -0.025em;
+        line-height: 1.15;
+      }
+
+      .letter-request__grid span {
+        display: block;
+        color: var(--muted);
+        font-size: 7.7pt;
+        line-height: 1.45;
+      }
+
+      .letter-signature {
+        margin-top: 4mm;
+        color: var(--navy);
+        font-size: 9.4pt;
+        line-height: 1.45;
+      }
+
+      .letter-signature strong {
+        display: block;
+        margin-bottom: 9mm;
+      }
+
+      .letter-signature__line {
+        width: 68mm;
+        margin-bottom: 1.3mm;
+        padding-top: 5mm;
+        border-top: 0.25mm solid #a8b6ae;
+        color: var(--muted);
+        font-size: 8pt;
+        line-height: 1.55;
+      }
+
+      .letter-signature__line span {
+        display: inline-block;
+        min-width: 31mm;
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Page 3 — starting point                                            */
+      /* ------------------------------------------------------------------ */
+
+      .qbo-table td:first-child {
+        width: 24%;
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      .section-title-row {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8mm;
+        margin: 4.2mm 0 1.8mm;
+      }
+
+      .section-title-row h3 {
+        margin: 0;
+        font-size: 12.4pt;
+      }
+
+      .section-title-row .aside-tag {
+        color: var(--gold);
+        font-size: 7.2pt;
+        font-weight: 800;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+
+      .value-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2.4mm;
+        margin-bottom: 5.5mm;
+      }
+
+      .value-chip {
+        min-height: 17mm;
+        padding: 2.5mm 2.8mm;
+        border: 0.25mm solid var(--line);
+        border-radius: 2mm;
+        background: #fbfaf7;
+        color: #40554c;
+        font-size: 8pt;
+        font-weight: 600;
+        line-height: 1.35;
+      }
+
+      .value-chip span {
+        display: block;
+        margin-bottom: 1.2mm;
+        color: var(--gold);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 10pt;
+        font-weight: 600;
+      }
+
+      .issue-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3.4mm 4.6mm;
+      }
+
+      .issue {
+        display: grid;
+        grid-template-columns: 7.2mm 1fr;
+        gap: 2.6mm;
+        padding-top: 2.5mm;
+        border-top: 0.35mm solid #cfdcd4;
+      }
+
+      .issue__num {
+        color: var(--gold);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 16pt;
+        font-weight: 500;
+        line-height: 1;
+      }
+
+      .issue h3 {
+        margin: 0 0 1.2mm;
+        font-family: Calibri, "Segoe UI", Arial, sans-serif;
+        font-size: 9.6pt;
+        font-weight: 800;
+        letter-spacing: 0;
+        line-height: 1.3;
+      }
+
+      .issue p {
+        margin: 0;
+        color: #4e6159;
+        font-size: 8.55pt;
+        line-height: 1.44;
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Page 4 — bespoke proposition                                       */
+      /* ------------------------------------------------------------------ */
+
+      .pillar-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3.2mm 4.4mm;
+        margin: 1mm 0 4.5mm;
+      }
+
+      .pillar {
+        padding: 3.1mm 3.7mm 3mm;
+        border: 0.25mm solid var(--line);
+        border-radius: 2.2mm;
+        background: #fff;
+      }
+
+      .pillar__head {
+        display: flex;
+        align-items: center;
+        gap: 2mm;
+        margin-bottom: 1.3mm;
+      }
+
+      .pillar__mark {
+        display: inline-block;
+        width: 1.6mm;
+        height: 4.2mm;
+        border-radius: 0.8mm;
+        background: var(--green);
+      }
+
+      .pillar h3 {
+        margin: 0;
+        font-family: Calibri, "Segoe UI", Arial, sans-serif;
+        font-size: 9.6pt;
+        font-weight: 800;
+        letter-spacing: -0.005em;
+      }
+
+      .pillar p {
+        margin: 0;
+        color: #4d6259;
+        font-size: 8.65pt;
+        line-height: 1.44;
+      }
+
+      .app-figure {
+        margin: 0;
+      }
+
+      .app-figure__frame {
+        padding: 1.3mm;
+        border: 0.25mm solid #d5e2da;
+        border-radius: 2.6mm;
+        background: #f5f8f6;
+        box-shadow: 0 2mm 6mm rgba(16, 43, 63, 0.08);
+      }
+
+      .app-figure img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 1.8mm;
+      }
+
+      .app-figure figcaption {
+        display: flex;
+        justify-content: space-between;
+        gap: 6mm;
+        margin-top: 1.8mm;
+        color: #7f8e86;
+        font-size: 7.4pt;
+        line-height: 1.35;
+      }
+
+      .app-figure figcaption strong {
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      .page-four-note {
+        display: flex;
+        gap: 2.2mm;
+        align-items: flex-start;
+        margin-top: 3.7mm;
+        padding-top: 3.1mm;
+        border-top: 0.25mm solid var(--line);
+        color: #556960;
+        font-size: 8.6pt;
+        line-height: 1.45;
+      }
+
+      .page-four-note b {
+        color: var(--green-deep);
+        white-space: nowrap;
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Page 5 — comparison                                                */
+      /* ------------------------------------------------------------------ */
+
+      .comparison td {
+        padding-top: 1.8mm;
+        padding-bottom: 1.8mm;
+        font-size: 8.25pt;
+        line-height: 1.35;
+      }
+
+      .comparison th {
+        padding-top: 1.8mm;
+        padding-bottom: 1.8mm;
+        font-size: 7.2pt;
+      }
+
+      .comparison td:first-child {
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      .comparison td:nth-child(2) {
+        color: #64726e;
+      }
+
+      .comparison td:nth-child(3) {
+        color: #254e43;
+        background: #f7fbf8;
+      }
+
+      .comparison tbody tr:nth-child(even) td:nth-child(3) {
+        background: #f1f8f4;
+      }
+
+      .comparison-bottom {
+        display: grid;
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 4.2mm;
+        margin-top: 4mm;
+      }
+
+      .comparison-bottom .callout {
+        font-size: 8.7pt;
+        line-height: 1.44;
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Page 6 — financial consideration                                   */
+      /* ------------------------------------------------------------------ */
+
+      .finance-table td:nth-child(1) {
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      .finance-table td:nth-child(n + 2) {
+        white-space: nowrap;
+      }
+
+      .finance-table .same {
+        color: var(--green-deep);
+        font-weight: 700;
+      }
+
+      .finance-callouts {
+        display: grid;
+        grid-template-columns: 1.04fr 0.96fr;
+        gap: 4.1mm;
+        margin: 4.5mm 0 4.3mm;
+      }
+
+      .finance-callouts .callout {
+        font-size: 8.8pt;
+        line-height: 1.46;
+      }
+
+      .finance-callouts .callout h3 {
+        font-size: 10.2pt;
+        margin-bottom: 2mm;
+      }
+
+      .promise-list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .promise-list li {
+        margin-bottom: 1.1mm;
+        padding-left: 4.3mm;
+        position: relative;
+      }
+
+      .promise-list li::before {
+        content: "";
+        position: absolute;
+        top: 1.6mm;
+        left: 0;
+        width: 1.45mm;
+        height: 1.45mm;
+        border-radius: 50%;
+        background: var(--green);
+      }
+
+      .no-ask {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.9mm;
+        margin: 0 0 4.2mm;
+      }
+
+      .no-ask span {
+        display: inline-block;
+        padding: 1.3mm 2.5mm;
+        border: 0.25mm solid #d6e5dc;
+        border-radius: 99mm;
+        background: #f5faf7;
+        color: var(--green-deep);
+        font-size: 7.7pt;
+        font-weight: 700;
+      }
+
+      .year-table {
+        margin-bottom: 0;
+      }
+
+      .year-table td,
+      .year-table th {
+        padding-top: 1.45mm;
+        padding-bottom: 1.45mm;
+        font-size: 8.3pt;
+      }
+
+      .year-table td:not(:first-child),
+      .year-table th:not(:first-child) {
+        text-align: right;
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Page 7 — implementation & risk                                     */
+      /* ------------------------------------------------------------------ */
+
+      .phase-table td {
+        padding-top: 1.75mm;
+        padding-bottom: 1.75mm;
+        font-size: 8.25pt;
+        line-height: 1.36;
+      }
+
+      .phase-table td:first-child {
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      .phase-table .phase-time {
+        display: block;
+        margin-top: 0.6mm;
+        color: var(--gold);
+        font-size: 7.1pt;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      .acceptance-block {
+        margin-top: 3.3mm;
+      }
+
+      .acceptance-block .check-list {
+        column-count: 2;
+        column-gap: 8mm;
+        font-size: 8.5pt;
+        line-height: 1.42;
+      }
+
+      .acceptance-block .check-list li {
+        break-inside: avoid;
+        margin-bottom: 1.05mm;
+      }
+
+      .risk-block {
+        margin-top: 3.3mm;
+      }
+
+      .risk-block td {
+        padding-top: 1.45mm;
+        padding-bottom: 1.45mm;
+        font-size: 8.15pt;
+        line-height: 1.34;
+      }
+
+      .risk-block td:first-child {
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Page 8 — recommendation & approval                                 */
+      /* ------------------------------------------------------------------ */
+
+      .recommendation {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 5mm;
+        margin-bottom: 4.2mm;
+        padding: 4.2mm 4.7mm;
+        border: 0.25mm solid #c9e1d4;
+        border-radius: 2.6mm;
+        background: linear-gradient(135deg, #f0f8f4, #fff);
+      }
+
+      .recommendation h3 {
+        margin-bottom: 1.6mm;
+        font-size: 12pt;
+      }
+
+      .recommendation p {
+        margin: 0;
+        color: #3d584d;
+        font-size: 9.3pt;
+        line-height: 1.48;
+      }
+
+      .recommendation__facts {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1.6mm;
+        padding-left: 4.5mm;
+        border-left: 0.25mm solid #d4e4db;
+        color: var(--navy);
+        font-size: 8.7pt;
+        font-weight: 700;
+        line-height: 1.35;
+      }
+
+      .recommendation__facts span::before {
+        content: "✓";
+        margin-right: 1.8mm;
+        color: var(--green);
+        font-weight: 800;
+      }
+
+      .options-table {
+        margin-bottom: 4.2mm;
+      }
+
+      .options-table td {
+        padding-top: 1.6mm;
+        padding-bottom: 1.6mm;
+        font-size: 8.2pt;
+        line-height: 1.35;
+      }
+
+      .options-table td:first-child {
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      .options-table .recommended-row td {
+        background: #eef8f3 !important;
+      }
+
+      .options-table .recommended-row td:first-child {
+        color: var(--green-deep);
+      }
+
+      .decision-box {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3mm;
+        margin: 0 0 3.6mm;
+        padding: 3.3mm 3.8mm;
+        border: 0.25mm solid var(--line);
+        border-radius: 2.2mm;
+        background: #fbfaf7;
+      }
+
+      .decision-box label {
+        color: var(--navy);
+        font-size: 8.8pt;
+        font-weight: 700;
+        line-height: 1.4;
+      }
+
+      .decision-box small {
+        display: block;
+        margin-top: 1mm;
+        color: var(--muted);
+        font-size: 7.3pt;
+        font-weight: 400;
+        line-height: 1.35;
+      }
+
+      .box {
+        display: inline-block;
+        width: 3.1mm;
+        height: 3.1mm;
+        margin-right: 1.8mm;
+        border: 0.35mm solid #9eb0a7;
+        border-radius: 0.4mm;
+        vertical-align: -0.45mm;
+      }
+
+      .approval-note {
+        margin: 0 0 4.2mm;
+        color: #50635b;
+        font-size: 8.8pt;
+        line-height: 1.46;
+      }
+
+      .signoff {
+        margin-bottom: 3mm;
+      }
+
+      .signoff td {
+        height: 10mm;
+        padding: 1.45mm 2.8mm;
+        vertical-align: bottom;
+        color: var(--muted);
+        font-size: 7.7pt;
+      }
+
+      .signoff td:first-child {
+        width: 18%;
+        color: var(--navy);
+        font-weight: 700;
+        vertical-align: middle;
+      }
+
+      .signoff td:nth-child(n + 2) {
+        width: 41%;
+        height: 11.4mm;
+      }
+
+      .signoff thead td {
+        height: auto;
+        padding-top: 2mm;
+        padding-bottom: 2mm;
+        border-color: var(--navy);
+        background: var(--navy);
+        color: #fff;
+        font-size: 7.7pt;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        vertical-align: middle;
+      }
+
+      .signoff thead td:first-child {
+        color: #fff;
+      }
+
+      .signoff-foot {
+        display: flex;
+        justify-content: space-between;
+        gap: 6mm;
+        margin-top: 1.4mm;
+        color: #7a8881;
+        font-size: 7.5pt;
+        line-height: 1.4;
+      }
+
+      /* ------------------------------------------------------------------ */
+      /*  Page 9 — appendix                                                  */
+      /* ------------------------------------------------------------------ */
+
+      .coverage-table td {
+        padding-top: 1.05mm;
+        padding-bottom: 1.05mm;
+        font-size: 7.8pt;
+        line-height: 1.3;
+      }
+
+      .coverage-table th {
+        padding-top: 1.55mm;
+        padding-bottom: 1.55mm;
+        font-size: 7pt;
+      }
+
+      .coverage-table td:first-child {
+        color: var(--navy);
+        font-weight: 700;
+      }
+
+      .coverage-table td:nth-child(3) {
+        font-size: 7.2pt;
+        font-weight: 800;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+      }
+
+      .status-delivered {
+        color: var(--green-deep);
+      }
+
+      .status-phase {
+        color: #96702d;
+      }
+
+      .status-scope {
+        color: #687b8a;
+      }
+
+      .coverage-table tr td:nth-child(3) {
+        background: #f7fbf8;
+      }
+
+      .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2mm 4mm;
+        margin-top: 3.4mm;
+        padding-top: 2.8mm;
+        border-top: 0.25mm solid var(--line);
+        color: var(--muted);
+        font-size: 7.5pt;
+        line-height: 1.43;
+      }
+
+      .legend b {
+        color: var(--navy);
+      }
+
+      .end-mark {
+        margin-top: 4.2mm;
+        color: var(--gold);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 9pt;
+        font-weight: 600;
+        letter-spacing: 0.03em;
+        text-align: center;
+      }
+
+      @media screen {
+        body {
+          padding: 12mm 0;
+        }
+        .page {
+          margin-bottom: 9mm;
+          box-shadow: 0 5mm 16mm rgba(16, 43, 63, 0.14);
+        }
+      }
+
+      @media print {
+        body {
+          padding: 0;
+          background: #fff;
+        }
+        .page {
+          margin: 0;
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ================================================================== -->
+    <!-- 1 · COVER                                                          -->
+    <!-- ================================================================== -->
+    <section class="page cover">
+      <div class="cover-top">
+        <div class="cover-brand">
+          <div class="cover-sahad">
+            <span class="cover-logo"><img src="assets/sahad-logo.png" alt="Sahad Hospitals logo" /></span>
+            <div>
+              <div class="cover-sahad__name">sahad</div>
+              <div class="cover-sahad__sub">HOSPITALS</div>
+            </div>
+          </div>
+          <div class="cover-asaa">
+            ASAA ROYALS ASSOCIATES
+            <span>MANAGEMENT APPLICATION · DECEMBER 2026</span>
+          </div>
+        </div>
+        <p class="cover-kicker">Application for management approval</p>
+        <h1 class="cover-title">A bespoke accounting solution for <em>Sahad Hospitals.</em></h1>
+        <p class="cover-sub">
+          A written case for transitioning from QuickBooks Online to a finance workspace built around Sahad’s ledger,
+          its people and its revenue model.
+        </p>
+        <div class="cover-rule"></div>
+      </div>
+      <div class="cover-bottom">
+        <div>
+          <div class="cover-costs">
+            <div class="cover-cost cover-cost--green">
+              <div class="cover-cost__label">Recurring software fee</div>
+              <div class="cover-cost__value">$50<span style="font-size: 12pt"> / month</span></div>
+              <div class="cover-cost__sub">The same monthly subscription currently paid for QBO — approximately $600 a year. No increase is proposed.</div>
+            </div>
+            <div class="cover-cost">
+              <div class="cover-cost__label">One-off logistics cost</div>
+              <div class="cover-cost__value">₦500,000</div>
+              <div class="cover-cost__sub">Estimated logistics cost of development. It is a one-off contribution — not a development fee.</div>
+            </div>
+            <div class="cover-cost">
+              <div class="cover-cost__label">Development fee</div>
+              <div class="cover-cost__value">₦0</div>
+              <div class="cover-cost__sub">No separate fee for building the solution is included in this application.</div>
+            </div>
+          </div>
+          <div class="cover-meta">
+            <div>
+              <div class="cover-meta__label">Submitted to</div>
+              <div class="cover-meta__value">The Management<span>Sahad Hospitals Ltd</span></div>
+            </div>
+            <div>
+              <div class="cover-meta__label">Submitted by</div>
+              <div class="cover-meta__value">Asaa Royals Associates<span>Accounting solution development partner</span></div>
+            </div>
+            <div>
+              <div class="cover-meta__label">Date</div>
+              <div class="cover-meta__value">22 December 2026<span>For consideration and approval</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="cover-foot">
+          <span>Private &amp; confidential · For management consideration</span>
+          <span>Ref. ARA / SHL / ACCOUNTING / 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- 2 · APPLICATION LETTER                                              -->
+    <!-- ================================================================== -->
+    <section class="page">
+      <div class="page-head">
+        <div><strong>Sahad Hospitals Ltd</strong><span class="sep">•</span>Application for a bespoke accounting solution</div>
+        <div class="page-head__right">Asaa Royals Associates</div>
+      </div>
+      <div class="page-body">
+        <div class="letter-meta">
+          <div>
+            <strong>The Management</strong>
+            Sahad Hospitals Ltd
+          </div>
+          <div class="letter-meta__date">22 December 2026</div>
+        </div>
+        <div class="subject-box">
+          APPLICATION FOR APPROVAL:<br />TRANSITION TO A BESPOKE ACCOUNTING SOLUTION
+        </div>
+        <div class="letter-body">
+          <p class="letter-salutation">Dear Members of Management,</p>
+          <p>
+            <strong>Asaa Royals Associates</strong> respectfully applies for Management’s approval to transition
+            <strong>Sahad Hospitals Ltd</strong> from QuickBooks Online (QBO) to the bespoke accounting solution
+            demonstrated to the team. The team has reviewed the working application and responded positively to its
+            journal-centred design, clearer reporting and focus on the information Sahad’s finance function actually needs.
+          </p>
+          <p>
+            QBO has been a credible general accounting product. Its established routines, broad set of accounting modules,
+            bank rules and reporting capabilities remain useful. The difficulty is not that QBO is incapable; it is that
+            QBO was designed for a generic business, not for Sahad’s finance-only, revenue-head-driven model. The bespoke
+            application places patient collections by revenue head at the centre of the ledger, supports journal-based
+            control and removes much of the module complexity that Sahad does not use. It can also evolve around the
+            Hospital’s requirements rather than around a fixed product roadmap.
+          </p>
+          <p>
+            The commercial request is deliberately modest. The recurring software subscription will be maintained at
+            <strong>$50 per month</strong>, approximately <strong>$600 per year</strong> — the same amount currently paid
+            for QBO. The only additional cost is a <strong>one-off logistics cost of development estimated at ₦500,000</strong>.
+            No separate development fee is included in this application.
+          </p>
+          <div class="letter-request">
+            <div class="letter-request__title">The request at a glance</div>
+            <div class="letter-request__grid">
+              <div><strong>$50 / month</strong><span>Recurring software fee — unchanged from QBO (approx. $600/year).</span></div>
+              <div><strong>₦500,000</strong><span>One-off logistics cost of development — not a development fee.</span></div>
+              <div><strong>₦0</strong><span>Separate development fee. No other incremental cost is proposed.</span></div>
+            </div>
+          </div>
+          <p>
+            The case in this application sets out what QBO provides today, what the bespoke application already demonstrates, how
+            the remaining capabilities will be phased, and the financial and control safeguards proposed. Our
+            recommendation is to approve the transition, with a parallel validation period and formal sign-off before
+            QBO is retired.
+          </p>
+          <p>We thank Management for the opportunity to present this work and would be pleased to begin mobilisation on approval.</p>
+          <div class="letter-signature">
+            Yours faithfully,<br />
+            <strong>For and on behalf of Asaa Royals Associates</strong>
+            <div class="letter-signature__line">
+              Name: ______________________________<br />
+              Position: ___________________________<br />
+              Date: _______________________________
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page-foot"><span>Private &amp; confidential · For management consideration</span><span class="page-num"></span></div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- 3 · THE STARTING POINT                                              -->
+    <!-- ================================================================== -->
+    <section class="page">
+      <div class="page-head">
+        <div><strong>Sahad Hospitals Ltd</strong><span class="sep">•</span>Application for a bespoke accounting solution</div>
+        <div class="page-head__right">Asaa Royals Associates</div>
+      </div>
+      <div class="page-body">
+        <p class="kicker">01 · The starting point</p>
+        <h2>QBO has served Sahad.<br />It is not built around Sahad.</h2>
+        <p class="lead">
+          QuickBooks Online is a capable, mature general accounting product. The question is not whether it works; it is
+          whether it fits the way Sahad’s finance function is now required to work.
+        </p>
+
+        <div class="subhead-row"><span class="index">1.1</span><h3>What the team currently has in QBO</h3></div>
+        <p>
+          QBO is organised as a broad business-finance suite. Within Sahad’s workspace, the visible menu covers five areas:
+        </p>
+        <table class="qbo-table table-small">
+          <thead>
+            <tr><th style="width: 22%">QBO area</th><th>What the team currently has</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Accounting</td><td>Client overview · Books review · Bank transactions · Integration transactions · Reconcile · Rules · Chart of accounts · Recurring transactions</td></tr>
+            <tr><td>Expenses &amp; Bills</td><td>Expense transactions · Suppliers · Bills</td></tr>
+            <tr><td>Sales &amp; Get Paid</td><td>Overview · Sales transactions · Invoices · Products &amp; services</td></tr>
+            <tr><td>Customer Hub</td><td>Overview · Customers &amp; leads · Estimate</td></tr>
+            <tr><td>Team</td><td>Employees</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">
+          Source: QBO navigation shown by the finance team and reviewed at the demonstration. QBO provides further
+          functionality beyond this menu; the table describes the working set observed at Sahad, not an audit of every
+          plan entitlement or product feature.
+        </p>
+
+        <div class="section-title-row">
+          <h3>What the team rightly values</h3>
+          <span class="aside-tag">Strengths to preserve</span>
+        </div>
+        <div class="value-grid">
+          <div class="value-chip"><span>01</span>Established double-entry discipline and an audit trail</div>
+          <div class="value-chip"><span>02</span>A broad set of accounting modules that can support many businesses</div>
+          <div class="value-chip"><span>03</span>Bank feeds, rules, recurring transactions and app integrations</div>
+          <div class="value-chip"><span>04</span>A familiar workspace, search and reporting environment</div>
+        </div>
+
+        <div class="section-title-row">
+          <h3>Where the fit breaks down for Sahad</h3>
+          <span class="aside-tag">The case for change</span>
+        </div>
+        <div class="issue-grid">
+          <div class="issue">
+            <div class="issue__num">01</div>
+            <div>
+              <h3>The revenue question sits outside the product.</h3>
+              <p>
+                QBO can report income by account, but Sahad’s first management question is what was received under each
+                <strong>hospital revenue head</strong>. The chart supplied for migration had no patient-revenue posting
+                accounts, and the head-level view had to be built around — rather than inside — the accounting system.
+              </p>
+            </div>
+          </div>
+          <div class="issue">
+            <div class="issue__num">02</div>
+            <div>
+              <h3>The cost of access rises with the team.</h3>
+              <p>
+                Subscription and user limits constrain how many people can work in the books or see the reports they need.
+                As the finance function grows, access becomes an upgrade conversation rather than a straightforward
+                extension of the team.
+              </p>
+            </div>
+          </div>
+          <div class="issue">
+            <div class="issue__num">03</div>
+            <div>
+              <h3>Breadth creates friction.</h3>
+              <p>
+                Invoices, estimates, products and services, and sales pipelines support a billing journey that already
+                belongs to Sahad’s hospital operating system. Extra modules slow learning, pull attention away from the
+                finance-only job and contributed to the system being left aside.
+              </p>
+            </div>
+          </div>
+          <div class="issue">
+            <div class="issue__num">04</div>
+            <div>
+              <h3>Customisation is constrained.</h3>
+              <p>
+                A generic product follows a generic roadmap. Sahad cannot easily reshape its chart structure, reporting
+                groups or workflow around its own processes, and formal changes depend on vendor priorities and settings
+                rather than the finance team’s next question.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page-foot"><span>Private &amp; confidential · For management consideration</span><span class="page-num"></span></div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- 4 · THE BESPOKE PROPOSITION                                         -->
+    <!-- ================================================================== -->
+    <section class="page">
+      <div class="page-head">
+        <div><strong>Sahad Hospitals Ltd</strong><span class="sep">•</span>Application for a bespoke accounting solution</div>
+        <div class="page-head__right">Asaa Royals Associates</div>
+      </div>
+      <div class="page-body">
+        <p class="kicker">02 · The bespoke proposition</p>
+        <h2>One ledger. Eight revenue heads.<br />A clearer view of Sahad.</h2>
+        <p class="lead">
+          The working application is not a rebadged QBO. It is a finance workspace shaped around how Sahad’s money is
+          received and spent — already built, demonstrated and reviewed by the team.
+        </p>
+
+        <div class="pillar-grid">
+          <div class="pillar">
+            <div class="pillar__head"><span class="pillar__mark"></span><h3>A journal-first spine</h3></div>
+            <p>
+              Every figure in the dashboard and statements is generated from posted double-entry journals. Drafts never
+              touch the ledger; posted entries are reversed, never deleted; every amount can be traced to its source entry.
+            </p>
+          </div>
+          <div class="pillar">
+            <div class="pillar__head"><span class="pillar__mark"></span><h3>Revenue by head, as a first-class view</h3></div>
+            <p>
+              Outpatient, inpatient, theatre, maternity, laboratory, radiology, pharmacy and HMO/corporate collections are
+              attributed separately — with receipts, share, monthly trend, prior-year comparison and journal drill-through.
+            </p>
+          </div>
+          <div class="pillar">
+            <div class="pillar__head"><span class="pillar__mark"></span><h3>One complete finance picture</h3></div>
+            <p>
+              Profit or loss, financial position, trial balance, general ledger, supplier bills, Accounts Payable tie-out
+              and bank reconciliation are views of the same ledger — not separate spreadsheets that must be reconciled by hand.
+            </p>
+          </div>
+          <div class="pillar">
+            <div class="pillar__head"><span class="pillar__mark"></span><h3>Less system, more fit</h3></div>
+            <p>
+              A familiar QBO-style navigation is kept, but the workspace is stripped back to the finance function’s work.
+              Patient charging stays where it belongs — in Sahad’s hospital system — rather than being duplicated here.
+            </p>
+          </div>
+        </div>
+
+        <figure class="app-figure">
+          <div class="app-figure__frame">
+            <img src="assets/dashboard-crop.png" alt="Screenshot of the Sahad bespoke finance dashboard showing cash, patient collections, spend and surplus, monthly performance and collections mix" />
+          </div>
+          <figcaption>
+            <span><strong>Working MVP · finance overview</strong> — illustrative FY 2026 close at 30 November 2026.</span>
+            <span>Delivered for review · illustrative data only</span>
+          </figcaption>
+        </figure>
+
+        <div class="page-four-note">
+          <b>Already delivered:</b>
+          <span>
+            the 114-account uploaded chart plus 21 clearly marked posting additions; journal authoring and reversal;
+            revenue and receipts registers; expense analysis; supplier bills and payments; bank reconciliation; a printable
+            management-report pack; and customer, supplier and team directories.
+          </span>
+        </div>
+      </div>
+      <div class="page-foot"><span>Private &amp; confidential · For management consideration</span><span class="page-num"></span></div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- 5 · COMPARISON                                                      -->
+    <!-- ================================================================== -->
+    <section class="page">
+      <div class="page-head">
+        <div><strong>Sahad Hospitals Ltd</strong><span class="sep">•</span>Application for a bespoke accounting solution</div>
+        <div class="page-head__right">Asaa Royals Associates</div>
+      </div>
+      <div class="page-body">
+        <p class="kicker">03 · The comparison</p>
+        <h2>QBO vs bespoke: where the advantage is real.</h2>
+        <p class="lead">
+          The case for change rests on fit, control and focus — not on claiming that a new system is better at everything.
+          The table separates what is already working in the MVP from what will be phased and what is intentionally outside scope.
+        </p>
+        <table class="comparison">
+          <thead>
+            <tr>
+              <th style="width: 18%">Dimension</th>
+              <th style="width: 35%">QBO today</th>
+              <th style="width: 47%">Bespoke solution for Sahad</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Core ledger</td>
+              <td>A mature, general double-entry ledger with chart, transactions and standard controls.</td>
+              <td>A journal-first ledger in which every report is derived from posted entries; drafts stay outside the books; reversals preserve the audit trail.</td>
+            </tr>
+            <tr>
+              <td>Revenue by hospital head</td>
+              <td>Generic income categories and standard reports; no dedicated hospital revenue-head view.</td>
+              <td>Purpose-built view of all eight collection heads, with monthly trend, prior-year comparison, receipts and journal drill-through.</td>
+            </tr>
+            <tr>
+              <td>Patient billing, invoicing &amp; estimates</td>
+              <td>Invoices, estimates, products &amp; services and a customer pipeline are included.</td>
+              <td>Intentionally outside the current scope: patient charging stays in Sahad’s hospital system. Finance can revisit a finance-side need later if one emerges.</td>
+            </tr>
+            <tr>
+              <td>Bank automation &amp; recurring entries</td>
+              <td>Established strengths in bank feeds, bank rules, recurring transactions and integrations.</td>
+              <td>Bank register and reconciliation workspace are delivered. Automated feeds, rules and recurring journals are Phase 2 items — not claimed as complete today.</td>
+            </tr>
+            <tr>
+              <td>Bills, suppliers &amp; payables</td>
+              <td>Expenses, suppliers and bills in a broad, generic set-up.</td>
+              <td>Accrual bills, part-payment tracking, supplier history and automatic tie-out to Accounts Payable (2115), shaped around Sahad’s chart.</td>
+            </tr>
+            <tr>
+              <td>Financial reporting</td>
+              <td>Wide library of standard reports; tailoring of presentation and management groups can require workarounds.</td>
+              <td>Profit or loss, financial position, trial balance and general ledger from one source — with management-friendly groups, prior-year view, CSV and a printable statement pack.</td>
+            </tr>
+            <tr>
+              <td>Users &amp; access</td>
+              <td>User capacity is tied to the subscription plan; adding users can mean an upgrade.</td>
+              <td>No per-user licence tier is proposed. Access can be scoped to the finance team and approved reviewers, with controls finalised before go-live.</td>
+            </tr>
+            <tr>
+              <td>Customisation</td>
+              <td>A generic product with a shared roadmap; changes depend on vendor priorities and available settings.</td>
+              <td>Built for Sahad’s finance model. New reports and refinements can be prioritised around the team’s requirements, under agreed change control.</td>
+            </tr>
+            <tr>
+              <td>Recurring cost</td>
+              <td><strong>$50 per month</strong>, approximately $600 per year, for the current QBO arrangement.</td>
+              <td><strong>Same $50 per month</strong>, approximately $600 per year, plus a one-off logistics cost of development estimated at ₦500,000. No development fee.</td>
+            </tr>
+            <tr>
+              <td>Delivery model</td>
+              <td>Established international provider; a broad hosted platform with its own support model.</td>
+              <td>Managed transition by Asaa Royals Associates: migration support, parallel validation, training and documented acceptance before QBO is retired.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="comparison-bottom">
+          <div class="callout callout--navy">
+            <h3>Where QBO remains stronger today</h3>
+            <p>
+              QBO has broader out-of-the-box scope: invoicing, estimates, product catalogue, connected banking, third-party
+              apps and a long operating history. This application does not pretend the MVP replicates all of it. It argues
+              that most of that breadth is not needed for Sahad’s finance-only use case, and that the missing automation
+              can be prioritised after the core ledger and reporting are live.
+            </p>
+          </div>
+          <div class="callout callout--green">
+            <h3>Where bespoke is better for Sahad</h3>
+            <p>
+              It is deeper precisely where Sahad needs depth: revenue-head collections, journal auditability, chart and
+              report structure, payables tie-out, an open seat model, and a delivery partner who can shape the next
+              increment around the Hospital rather than a global product plan.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="page-foot"><span>Private &amp; confidential · For management consideration</span><span class="page-num"></span></div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- 6 · FINANCIAL CONSIDERATION                                         -->
+    <!-- ================================================================== -->
+    <section class="page">
+      <div class="page-head">
+        <div><strong>Sahad Hospitals Ltd</strong><span class="sep">•</span>Application for a bespoke accounting solution</div>
+        <div class="page-head__right">Asaa Royals Associates</div>
+      </div>
+      <div class="page-body">
+        <p class="kicker">04 · Financial consideration</p>
+        <h2>Same run-rate. One modest one-off cost.<br />No development fee.</h2>
+        <p class="lead">
+          The proposal is designed to be budget-neutral in recurring terms. Management is asked to redirect the existing
+          $50 monthly software subscription, not to increase it.
+        </p>
+
+        <h4>4.1 · Cost comparison</h4>
+        <table class="finance-table">
+          <thead>
+            <tr>
+              <th style="width: 34%">Cost element</th>
+              <th style="width: 19%">Current QBO</th>
+              <th style="width: 28%">Proposed bespoke</th>
+              <th style="width: 19%">Movement</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Monthly software subscription</td><td>$50</td><td>$50</td><td class="same">Unchanged</td></tr>
+            <tr><td>Annual recurring subscription</td><td>approx. $600</td><td>approx. $600</td><td class="same">Unchanged</td></tr>
+            <tr><td>One-off logistics cost of development</td><td>—</td><td>₦500,000</td><td>+₦500,000 · Year 1 only</td></tr>
+            <tr><td>Separate development fee</td><td>—</td><td>₦0</td><td class="same">None</td></tr>
+            <tr><td><strong>Year 1 total cash cost</strong></td><td>$600</td><td>$600 + ₦500,000</td><td>One-off ₦500,000</td></tr>
+            <tr><td><strong>Year 2 onward (per year)</strong></td><td>$600</td><td>$600</td><td class="same">Unchanged</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">
+          Dollar and Naira amounts are shown separately because the exchange rate is not fixed in this application. The
+          subscription figures are the current QBO amount and the proposed bespoke amount as discussed at the meeting.
+        </p>
+
+        <div class="finance-callouts">
+          <div class="callout">
+            <h3>What the ₦500,000 represents</h3>
+            <p>
+              It is a <strong>one-off logistics cost of development</strong> — not a development fee. It contributes towards
+              the coordination, travel and deployment logistics associated with the development cycle. It is not
+              recurring and is not a charge for the software build itself. No other incremental cost is included in this
+              application.
+            </p>
+          </div>
+          <div class="callout callout--green">
+            <h3>What the same monthly spend buys</h3>
+            <ul class="promise-list">
+              <li>A ledger built around Sahad’s eight revenue heads</li>
+              <li>One audit-ready chain from journal to statement</li>
+              <li>No per-user licence tier in the proposed arrangement</li>
+              <li>A change backlog shaped by the finance team</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="no-ask">
+          <span>No increase to the monthly subscription</span>
+          <span>No separate development fee</span>
+          <span>No new hardware requirement</span>
+        </div>
+
+        <h4>4.2 · Three-year view at constant subscription rates</h4>
+        <table class="year-table">
+          <thead>
+            <tr>
+              <th style="width: 34%">Period</th>
+              <th style="width: 22%">QBO</th>
+              <th style="width: 27%">Bespoke</th>
+              <th style="width: 17%">Difference</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Year 1</td><td>$600</td><td>$600 + ₦500,000</td><td>+₦500,000 one-off</td></tr>
+            <tr><td>Year 2</td><td>$600</td><td>$600</td><td>—</td></tr>
+            <tr><td>Year 3</td><td>$600</td><td>$600</td><td>—</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td>Three-year total</td><td>$1,800</td><td>$1,800 + ₦500,000</td><td>+₦500,000 one-off</td></tr>
+          </tfoot>
+        </table>
+        <p class="table-note">
+          The three-year view holds the current subscription amounts constant for comparison. It excludes foreign-exchange
+          movements, bank charges and any future changes agreed by both parties. The only incremental cash cost sought
+          by this application is the one-time ₦500,000 logistics cost.
+        </p>
+      </div>
+      <div class="page-foot"><span>Private &amp; confidential · For management consideration</span><span class="page-num"></span></div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- 7 · IMPLEMENTATION & CONTROLS                                       -->
+    <!-- ================================================================== -->
+    <section class="page">
+      <div class="page-head">
+        <div><strong>Sahad Hospitals Ltd</strong><span class="sep">•</span>Application for a bespoke accounting solution</div>
+        <div class="page-head__right">Asaa Royals Associates</div>
+      </div>
+      <div class="page-body">
+        <p class="kicker">05 · Delivery &amp; controls</p>
+        <h2>A controlled transition,<br />not a leap of faith.</h2>
+        <p class="lead">
+          The objective is to move the finance function onto the bespoke ledger without interrupting reporting or losing
+          history. The transition is therefore phased, evidence-led and subject to sign-off at each gate.
+        </p>
+
+        <div class="callout callout--navy">
+          <h3>From MVP to live data</h3>
+          <p>
+            The application demonstrated to the team is a browser-only MVP seeded with illustrative data. Before it holds
+            live hospital records, production authentication, role-based access, audit logs, secure hosting, and tested
+            backup and restore will be implemented and demonstrated as part of the transition before go-live.
+          </p>
+        </div>
+
+        <h4 style="margin-top: 4mm">5.1 · Indicative delivery sequence</h4>
+        <table class="phase-table">
+          <thead>
+            <tr>
+              <th style="width: 21%">Phase</th>
+              <th style="width: 42%">Focus</th>
+              <th style="width: 37%">Output / gate</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1 · Mobilise<span class="phase-time">Week 1</span></td>
+              <td>Confirm scope, project owner, access matrix, data fields, reporting needs and acceptance criteria.</td>
+              <td>Signed project charter and final data request.</td>
+            </tr>
+            <tr>
+              <td>2 · Configure &amp; migrate<span class="phase-time">Weeks 2–3</span></td>
+              <td>Production set-up, opening trial balance, chart, customers, suppliers, open bills and historical records; enable controls.</td>
+              <td>Migrated workspace, control configuration and reconciliation pack.</td>
+            </tr>
+            <tr>
+              <td>3 · Parallel validation<span class="phase-time">Weeks 4–5</span></td>
+              <td>Run bespoke alongside QBO; compare trial balance, revenue heads, payables, bank statements and reports; resolve every difference.</td>
+              <td>Variance report signed by the Finance Lead.</td>
+            </tr>
+            <tr>
+              <td>4 · Go live &amp; handover<span class="phase-time">Week 6</span></td>
+              <td>Role-based training, cutover, backup/restore test, hypercare; retire QBO only after Management acceptance.</td>
+              <td>Acceptance certificate and handover pack.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">
+          Indicative six-week programme. Final duration will be confirmed at mobilisation and depends on timely access to
+          data, staff availability and parallel-run volume.
+        </p>
+
+        <div class="acceptance-block">
+          <h4>5.2 · Acceptance gates before QBO is retired</h4>
+          <ul class="check-list">
+            <li>Trial balance agrees to the approved opening position</li>
+            <li>Eight revenue heads reconcile to receipts and banks</li>
+            <li>Bill balances agree to Accounts Payable control (2115)</li>
+            <li>Bank reconciliations complete; exceptions explained</li>
+            <li>Financial statements approved by the Finance Lead</li>
+            <li>Roles, audit log and backup/restore tested and accepted</li>
+            <li>Finance staff trained and handover pack delivered</li>
+          </ul>
+        </div>
+
+        <div class="risk-block">
+          <h4>5.3 · Principal risks and mitigations</h4>
+          <table class="risk-table">
+            <thead>
+              <tr><th style="width: 24%">Risk</th><th>Mitigation</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Reporting disruption</td><td>Run in parallel with QBO; retire QBO only after an accepted close and Management sign-off.</td></tr>
+              <tr><td>Migration errors</td><td>Structured mapping, dry run, three-way checks (trial balance, revenue heads, payables) and documented variance resolution.</td></tr>
+              <tr><td>Low staff adoption</td><td>Keep familiar QBO-style navigation, role-based training, quick-reference guides and named finance champions.</td></tr>
+              <tr><td>Security or access gaps</td><td>Production authentication, least-privilege roles, audit logging, secure hosting and backup/restore testing before live data.</td></tr>
+              <tr><td>Scope drift</td><td>A prioritised backlog and written change approval for items outside the agreed transition scope.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="page-foot"><span>Private &amp; confidential · For management consideration</span><span class="page-num"></span></div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- 8 · RECOMMENDATION & DECISION                                       -->
+    <!-- ================================================================== -->
+    <section class="page">
+      <div class="page-head">
+        <div><strong>Sahad Hospitals Ltd</strong><span class="sep">•</span>Application for a bespoke accounting solution</div>
+        <div class="page-head__right">Asaa Royals Associates</div>
+      </div>
+      <div class="page-body">
+        <p class="kicker">06 · Decision requested</p>
+        <h2>The recommendation is to approve the transition.</h2>
+        <p class="lead">
+          The case is strongest on fit and control, and the financial ask is deliberately restrained: keep the recurring
+          subscription unchanged, meet a single logistics cost, and approve a controlled parallel implementation.
+        </p>
+
+        <div class="recommendation">
+          <div>
+            <h3>Recommendation</h3>
+            <p>
+              Approve the move from QBO to the bespoke solution on the terms in this application: <strong>$50 per month
+              (approximately $600 per year)</strong>, a <strong>one-off logistics cost of development estimated at
+              ₦500,000</strong>, and <strong>no separate development fee</strong>. Authorise a six-week phased transition
+              with parallel validation and require formal Management acceptance before QBO is retired.
+            </p>
+          </div>
+          <div class="recommendation__facts">
+            <span>Same recurring software fee as QBO</span>
+            <span>One-off ₦500,000 logistics cost only</span>
+            <span>No separate development fee</span>
+            <span>Parallel run before QBO retirement</span>
+          </div>
+        </div>
+
+        <h4>6.1 · Options considered</h4>
+        <table class="options-table">
+          <thead>
+            <tr>
+              <th style="width: 25%">Option</th>
+              <th style="width: 17%">Recurring</th>
+              <th style="width: 14%">One-off</th>
+              <th>Assessment</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>A · Remain on QBO</td>
+              <td class="nowrap">≈ $600 / year</td>
+              <td>—</td>
+              <td>Lower immediate change, but the revenue-head gap, seat constraints and tailoring limits remain. Not recommended.</td>
+            </tr>
+            <tr class="recommended-row">
+              <td>B · Approve bespoke transition</td>
+              <td class="nowrap">≈ $600 / year</td>
+              <td class="nowrap">₦500,000</td>
+              <td><strong>Recommended.</strong> Same run-rate, purpose-built fit, no development fee and a phased, controlled delivery.</td>
+            </tr>
+            <tr>
+              <td>C · Defer the decision</td>
+              <td class="nowrap">≈ $600 / year on QBO</td>
+              <td>—</td>
+              <td>Delays the one-off cost, but also delays the benefits; finance time continues on workarounds. Not recommended.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h4>6.2 · Management decision</h4>
+        <div class="decision-box">
+          <label><span class="box"></span>Approved<small>Proceed on the terms set out in this application.</small></label>
+          <label><span class="box"></span>Approved with conditions<small>State conditions below or on an attached memo.</small></label>
+          <label><span class="box"></span>Deferred<small>Request further information or a revised proposal.</small></label>
+        </div>
+        <p class="approval-note">
+          On approval, Asaa Royals Associates will issue a project charter within five working days. Sahad’s Finance Lead
+          will nominate the data and process owners, and a joint kick-off will confirm the migration cut-off, access
+          matrix and acceptance schedule.
+        </p>
+
+        <h4>Approval and submission</h4>
+        <table class="signoff">
+          <thead>
+            <tr>
+              <td>Confirmation</td>
+              <td>For Sahad Hospitals Ltd — Management approval</td>
+              <td>For Asaa Royals Associates — Submission</td>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Name</td><td></td><td></td></tr>
+            <tr><td>Position</td><td></td><td></td></tr>
+            <tr><td>Signature</td><td></td><td></td></tr>
+            <tr><td>Date</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+        <div class="signoff-foot">
+          <span>Respectfully submitted by Asaa Royals Associates · 22 December 2026</span>
+          <span>This application is private and intended for Sahad Hospitals Ltd management.</span>
+        </div>
+      </div>
+      <div class="page-foot"><span>Private &amp; confidential · For management consideration</span><span class="page-num"></span></div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- 9 · APPENDIX — QBO MENU COVERAGE MAP                                -->
+    <!-- ================================================================== -->
+    <section class="page">
+      <div class="page-head">
+        <div><strong>Sahad Hospitals Ltd</strong><span class="sep">•</span>Application for a bespoke accounting solution</div>
+        <div class="page-head__right">Asaa Royals Associates</div>
+      </div>
+      <div class="page-body">
+        <p class="kicker">Appendix A · Coverage map</p>
+        <h2>What QBO offers the team — and the bespoke response.</h2>
+        <p class="lead" style="margin-bottom: 3.3mm; font-size: 10.3pt">
+          This map goes behind the headline comparison. It records what is already demonstrated in the working MVP, what is
+          phased for later, and what is deliberately left outside the finance-only scope.
+        </p>
+
+        <table class="coverage-table">
+          <thead>
+            <tr>
+              <th style="width: 31%">QBO menu area / capability</th>
+              <th style="width: 48%">Bespoke response</th>
+              <th style="width: 21%">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Accounting · Client overview</td><td>Executive dashboard: cash, collections, spend, surplus, close checklist and recent journals.</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Accounting · Books review</td><td>Close checklist, trial balance check, AP tie-out and reconciliation controls.</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Accounting · Bank transactions</td><td>Bank account cards, cash movement and filterable transaction register.</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Accounting · Integration transactions</td><td>Hospital-system integration is not built in the MVP; scope can be agreed separately if finance needs automated feeds.</td><td class="status-scope">Outside current scope</td></tr>
+            <tr><td>Accounting · Reconcile</td><td>Current and savings account workspaces with clearing flags, statement balance and difference tracking.</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Accounting · Rules</td><td>Bank rules for auto-coding recurring receipts and payments.</td><td class="status-phase">Phase 2</td></tr>
+            <tr><td>Accounting · Chart of accounts</td><td>114 uploaded accounts preserved + 21 tagged MVP additions; search, balance drill-down and add-account flow.</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Accounting · Recurring transactions</td><td>Scheduled templates for rent, subscriptions, depreciation and similar entries.</td><td class="status-phase">Phase 2</td></tr>
+            <tr><td>Expenses &amp; Bills · Expense transactions</td><td>Spend overview by category and account, monthly cost analysis and expense journals.</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Expenses &amp; Bills · Suppliers</td><td>Supplier directory with attributed spend, open bills and payable history.</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Expenses &amp; Bills · Bills</td><td>Accrual bills, part payments, payment history and automatic tie-out to Accounts Payable (2115).</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Sales &amp; Get Paid · Overview</td><td>Revenue dashboard, eight-head mix and monthly collections trend.</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Sales &amp; Get Paid · Sales transactions</td><td>Receipts register for patient, HMO, rental and grant collections.</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Sales &amp; Get Paid · Invoices</td><td>Patient billing and charging remain in Sahad’s hospital operating system.</td><td class="status-scope">Outside current scope</td></tr>
+            <tr><td>Sales &amp; Get Paid · Products &amp; services</td><td>Clinical catalogue belongs in operations; no finance-side sales catalogue is required for the current use case.</td><td class="status-scope">Outside current scope</td></tr>
+            <tr><td>Customer Hub · Overview</td><td>Customer contribution to collections and relationship summary.</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Customer Hub · Customers &amp; leads</td><td>HMO, corporate, self-pay and lead directory with collection attribution.</td><td class="status-delivered">Delivered</td></tr>
+            <tr><td>Customer Hub · Estimate</td><td>Not required for the core finance use case; can be revisited if a finance-side need is confirmed.</td><td class="status-scope">Outside current scope</td></tr>
+            <tr><td>Team · Employees</td><td>Roster with department, role and gross salary context; payroll is posted through journals, not calculated in the MVP.</td><td class="status-delivered">Delivered (roster)</td></tr>
+          </tbody>
+        </table>
+
+        <div class="legend">
+          <span><b>Delivered</b> — working in the December 2026 MVP demonstrated to the team.</span>
+          <span><b>Phase 2</b> — recommended next increment, to be scoped after approval.</span>
+          <span><b>Outside current scope</b> — not required for the finance-only case, or handled by hospital operations.</span>
+        </div>
+        <p class="table-note">
+          The QBO items listed reflect the navigation visible in Sahad’s workspace and the matters discussed at the
+          demonstration. Nothing labelled Phase 2 or outside current scope is claimed as already delivered. The roadmap
+          will be confirmed in the project charter.
+        </p>
+        <p class="end-mark">— End of application —</p>
+      </div>
+      <div class="page-foot"><span>Private &amp; confidential · For management consideration</span><span class="page-num"></span></div>
+    </section>
+
+    <script>
+      (() => {
+        const pages = Array.from(document.querySelectorAll(".page"));
+        pages.forEach((page, index) => {
+          const num = page.querySelector(".page-num");
+          if (num) num.textContent = String(index + 1).padStart(2, "0") + " / " + String(pages.length).padStart(2, "0");
+        });
+      })();
+    </script>
+  </body>
+</html>

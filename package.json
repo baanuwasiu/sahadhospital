@@ -1,0 +1,39 @@
+{
+  "name": "sahad-hospitals-accounting",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b --pretty false",
+    "preview": "vite preview",
+    "e2e:check": "node scripts/e2e-check.mjs",
+    "feedback:check": "node scripts/feedback-check.mjs",
+    "responsive:check": "node scripts/responsive-check.mjs",
+    "visual:check": "node scripts/visual-check.mjs",
+    "pdf:samples": "node scripts/export-pdf-samples.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.2.8",
+    "@fontsource-variable/jetbrains-mono": "^5.2.8",
+    "@fontsource-variable/manrope": "^5.2.8",
+    "lucide-react": "^0.468.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.1",
+    "recharts": "^2.15.0",
+    "sonner": "^1.7.1"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.0.3",
+    "@types/react-dom": "^19.0.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.66.1",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.5"
+  },
+  "packageManager": "pnpm@11.28.5"
+}
